@@ -7,7 +7,7 @@ contract BasicNft is ERC721 {
     uint256 private s_tokenCounter;
     mapping (uint256 => string) private s_tokenIdToUris;
 
-    constructor() ERC721("Dogie", "Dog") {
+    constructor() ERC721("Dogie", "DOG") {
         s_tokenCounter = 0;
     }
 
